@@ -1,0 +1,13 @@
+# Keep build artifacts on a Linux filesystem, never on removable exFAT/FAT32
+# drives. exFAT cannot hard-link, so cargo has to *copy* each build script
+# into place before running it; with parallel jobs, a child process spawned
+# while the copy's write handle is still inherited makes the just-copied
+# script unexecutable and the build dies with
+#   error: failed to run custom build command for `<crate>`
+#   Caused by: Text file busy (os error 26)
+# This hit real builds on 2026-12-02 (flaky, roughly every other
+# from-scratch build). On btrfs/ext4 cargo hard-links instead and the
+# race does not exist. Relative path = workspace-root/target (the default
+# location), which keeps the repo portable across machines.
+[build]
+target-dir = "target"

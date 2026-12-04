@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"path": "auth_pq"
+		},
+		{
+			"path": "zajil-proto"
+		},
+		{
+			"path": "Zajil-server"
+		},
+		{
+			"path": "Zajil-client"
+		}
+	],
+	"settings": {}
+}

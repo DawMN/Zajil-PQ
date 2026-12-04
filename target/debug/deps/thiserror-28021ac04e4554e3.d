@@ -1,0 +1,14 @@
+/run/media/dawood/JUST_A_NORM/Rust/updates/Zajil-0.1.0/Zajil-0.1.0/target/debug/deps/thiserror-28021ac04e4554e3.d: /home/dawood/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/lib.rs /home/dawood/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/aserror.rs /home/dawood/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/display.rs /home/dawood/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/var.rs /home/dawood/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/private.rs /run/media/dawood/JUST_A_NORM/Rust/updates/Zajil-0.1.0/Zajil-0.1.0/target/debug/build/thiserror-cf1eeb55a70fa2ab/out/private.rs
+
+/run/media/dawood/JUST_A_NORM/Rust/updates/Zajil-0.1.0/Zajil-0.1.0/target/debug/deps/libthiserror-28021ac04e4554e3.rlib: /home/dawood/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/lib.rs /home/dawood/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/aserror.rs /home/dawood/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/display.rs /home/dawood/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/var.rs /home/dawood/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/private.rs /run/media/dawood/JUST_A_NORM/Rust/updates/Zajil-0.1.0/Zajil-0.1.0/target/debug/build/thiserror-cf1eeb55a70fa2ab/out/private.rs
+
+/run/media/dawood/JUST_A_NORM/Rust/updates/Zajil-0.1.0/Zajil-0.1.0/target/debug/deps/libthiserror-28021ac04e4554e3.rmeta: /home/dawood/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/lib.rs /home/dawood/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/aserror.rs /home/dawood/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/display.rs /home/dawood/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/var.rs /home/dawood/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/private.rs /run/media/dawood/JUST_A_NORM/Rust/updates/Zajil-0.1.0/Zajil-0.1.0/target/debug/build/thiserror-cf1eeb55a70fa2ab/out/private.rs
+
+/home/dawood/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/lib.rs:
+/home/dawood/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/aserror.rs:
+/home/dawood/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/display.rs:
+/home/dawood/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/var.rs:
+/home/dawood/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/private.rs:
+/run/media/dawood/JUST_A_NORM/Rust/updates/Zajil-0.1.0/Zajil-0.1.0/target/debug/build/thiserror-cf1eeb55a70fa2ab/out/private.rs:
+
+# env-dep:OUT_DIR=/run/media/dawood/JUST_A_NORM/Rust/updates/Zajil-0.1.0/Zajil-0.1.0/target/debug/build/thiserror-cf1eeb55a70fa2ab/out

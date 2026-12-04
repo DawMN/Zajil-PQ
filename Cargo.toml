@@ -1,0 +1,8 @@
+[workspace]
+resolver = "3"
+members = [
+    "auth_pq",
+    "zajil-proto",
+    "Zajil-server",
+    "Zajil-client",
+]

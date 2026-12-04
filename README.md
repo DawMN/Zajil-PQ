@@ -105,6 +105,7 @@ cargo run --release -- ./zajil_data 0.0.0.0:6060
 ```
 
 The server boots an interactive **admin console** on stdin:
+<img width="1897" height="954" alt="image" src="https://github.com/user-attachments/assets/1f8e8527-6aaa-4bcd-bece-8118384581b7" />
 
 | Command | Effect |
 |---|---|
@@ -156,6 +157,7 @@ cargo run --release
    `dawood-NNNNNN` with the key file written locally — or `L` to log in
    with an existing `<username>.key`.
 4. **Rooms** — join `general` or any room you are authorized for.
+<img width="1897" height="954" alt="image" src="https://github.com/user-attachments/assets/ae5089ec-1c32-48db-a453-447e70998921" />
 
 Chat commands:
 
